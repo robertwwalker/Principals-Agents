@@ -1,0 +1,307 @@
+---
+title: "The Friction of Agency and Solutions to Principal–Agent Problems"
+subtitle: "Problems, Examples, Solutions"
+author: "Robert W. Walker"
+format: 
+   revealjs:
+     theme: [custom.scss]
+     scrollable: true
+     logo: AGSMlogo.jpeg
+     footer: "GSM 6270 = P-A Problems"
+     multiplex:
+       url: 'https://multiplex-5adl.onrender.com'
+     html-math-method: katex
+     incremental: true
+     slide-number: c/t
+     transition: zoom
+     preview-links: true
+     lightbox: true
+---
+
+
+## The Logic of Delegation
+* **The Relationship**: A **principal** hires an **agent** to perform a service that requires delegating decision-making authority.
+* **The Friction**: Problems emerge when the principal cannot cheaply verify that the agent is acting in their best interest.
+* **Divergence**: The agent's personal utility (e.g., status, leisure, wealth) often competes with the principal's objectives (e.g., profit, efficiency).
+
+---
+
+## The Information Asymmetry Barrier
+* **Knowledge Gap**: Agents typically possess superior information about their own effort, specific skills, or the complexities of the task.
+* **Hidden Actions**: Because the principal is not "in the room," the agent has the opportunity to act in self-interest without detection.
+* **The Result**: This informational advantage is the "engine" of the agency problem, leading to inefficiency and welfare loss.
+
+---
+
+## Quantifying the Damage: Agency Costs
+* Jensen and Meckling (1976) define the total cost of this friction as the sum of three components:
+  
+$$AC = C_{monitoring} + C_{bonding} + L_{residual}$$
+
+* **Monitoring/Bonding**: The resources spent trying to "fix" the relationship.
+* **Residual Loss**: The remaining value lost because the agent's decisions still don't perfectly match the principal's ideal.
+
+---
+
+## Problem A: Adverse Selection
+* **The Pre-Contract Conflict**: Occurs when the principal cannot distinguish between "high-quality" and "low-quality" agents before hiring them.
+* **Hidden Information**: The agent knows their true ability or the risks involved, but the principal does not.
+* **Casual Solutions**: Screening, signaling, and credential verification.
+
+---
+
+## Problem B: Moral Hazard
+* **The Post-Contract Conflict**: Once the deal is signed, the agent may take hidden actions or excessive risks because the principal bears the cost.
+* **The Shift in Effort**: An agent might "shirk" (reduce effort) if they receive a flat salary regardless of performance.
+* **Casual Solutions**: Incentive pay, monitoring, and performance-based bonuses.
+
+---
+
+## Case 1: Executive Short-Termism
+* **The Conflict**: CEOs may prioritize quarterly earnings to secure immediate bonuses, even if it compromises the firm's long-term health (e.g., cutting R&D).
+* **The Scale**: In 2018, the average S&P 350 CEO earned **278 times** the pay of a typical worker, raising questions about whether pay truly reflects shareholder value.
+* **Casual Solutions**: Long-term vesting schedules and clawback clauses.
+
+---
+
+## Case 2: Investment Fund Risk-Taking
+* **The Conflict**: Fund managers often operate under "convex" pay structures (sharing in profits but not losses).
+* **The Gamble**: This encourages managers to "gamble for resurrection" with high-risk bets, as the downside falls primarily on the investors.
+* **Casual Solutions**: High-water marks and manager co-investment requirements.
+
+---
+
+## Case 3: Real Estate Speed vs. Price
+* **The Conflict**: Homeowners want the highest sale price; agents may prioritize a *fast* sale to minimize their own time and marketing costs.
+* **The Evidence**: Research shows houses owned by agents themselves sell for a **3% to 5% premium** compared to those they sell for clients.
+* **Casual Solutions**: Commission structures and dual-agency disclosures.
+
+---
+
+## Case 4: Supplier-Induced Medical Demand
+* **The Conflict**: Patients lack the expertise to judge treatment necessity, allowing physicians to influence demand for their own services.
+* **The Overuse**: Fee-for-service models can lead to "upcoding" or unnecessary tests to increase provider revenue.
+* **Casual Solutions**: Second opinions, capitation pay, and utilization reviews.
+
+---
+
+## Case 5: Franchise Quality Erosion
+* **The Conflict**: A local franchisee might cut costs (e.g., cleaning or ingredient quality) to boost their own profit, risking the global brand's reputation.
+* **The Free-Rider Problem**: One bad store harms the entire network, but the local owner only bears a fraction of that brand damage.
+* **Casual Solutions**: Brand standards, mystery shoppers, and franchise bonds.
+
+---
+
+## Case 6: Supply Chain Blind Spots
+* **The Conflict**: Suppliers may secretly use substandard materials or unsafe labor practices to increase their margins.
+* **The Visibility Gap**: The 2013 Rana Plaza disaster revealed that many brands didn't even know their products were being made in the unsafe facility.
+* **Casual Solutions**: Third-party audits and supplier certifications.
+
+---
+
+## Case 7: Bureaucratic Budget Maximization
+* **The Conflict**: Bureaucrats are incentivized to expand their agency's budget and power rather than maximizing public efficiency.
+* **Pork-Barrel Politics**: Elected officials may fund local "vanity projects" (like the "Bridge to Nowhere") to win votes at the taxpayers' expense.
+* **Casual Solutions**: Oversight committees and transparency laws (FOIA).
+
+---
+
+## Case 8: Insurance Moral Hazard
+* **The Conflict**: Once insured, policyholders may become less careful with their property or health, as the insurer now carries the financial risk.
+* **The Fraud Problem**: Organized rings stage accidents to exploit this system, costing insurers roughly **$20 billion annually**.
+* **Casual Solutions**: Deductibles, co-pays, and fraud detection units.
+
+---
+
+## Why These Problems Persist
+* **Transaction Costs**: Perfectly aligning incentives is often more expensive than just accepting a moderate level of "residual loss".
+* **The Coasean Reality**: In a world of hierarchies and hidden information, market price mechanisms are often suppressed by these internal frictions.
+* **Balance**: The goal is usually to *manage* agency costs rather than eliminate them entirely.
+
+---
+
+## Casual Solutions: A Brief Overview
+* While we will explore these later, most solutions fall into these buckets:
+  1. **Monitoring**: Audits, boards, and reports.
+  2. **Incentives**: Performance pay and stock options.
+  3. **Bonding**: Clawbacks and collateral.
+  4. **Reputation**: Long-term relationship value.
+
+---
+
+## Glossary of Conflict Terms
+* **Residual Loss**: The net loss to the principal from divergent agent behavior.
+* **Hidden Action**: Actions taken by the agent that the principal cannot see.
+* **Hidden Information**: Private data the agent has that the principal lacks.
+* **Upcoding**: Billing for a more expensive service than provided.
+
+---
+
+## Conclusion
+* The Principal-Agent Problem is a fundamental feature of any complex organization.
+* Conflict is driven by **divergent goals** and **asymmetric information**.
+* By identifying these specific frictions, we can begin to design better mechanisms for collaboration.
+
+- **Goal:** Not to eliminate problems entirely, but to **reduce** them through institutional design.
+
+---
+
+## Six Families of Solutions
+1. **Align Incentives:** Shared benefits for shared success.
+2. **Improve Monitoring:** Reporting, audits, and independent reviews.
+3. **Reduce Information Asymmetry:** Better disclosure and performance measures.
+4. **Constrain Discretion:** Approvals and segregation of duties.
+5. **Strengthen ex post Accountability:** Clawbacks and sanctions.
+6. **Selection & Socialization:** Screening, training, and culture.
+
+---
+
+## The Basic Logic: Jensen & Meckling
+- Jensen and Meckling (1976) focused on the **separation of ownership and control**.
+- Managers may:
+  - Consume "perquisites" (excessive perks).
+  - Shirk responsibilities.
+  - Pursue strategies benefiting themselves over owners.
+- Principals must incur costs to "bond" managers to their interests.
+
+---
+
+## The Basic Logic: Holmström’s Insight
+- **Moral Hazard:** When effort isn't directly observable.
+- **Informative Performance Signals:** Compensation should be tied to signals that reveal *contribution*, not just outcomes (which may involve luck).
+- **Key Lesson:** No single remedy is enough; a "bundle" of reinforcing mechanisms is required.
+
+---
+
+## Corporations: The Core Agency Problem
+- **Principals:** Shareholders (want long-term value).
+- **Agents:** Managers (may want high pay, job security, or "empire building").
+- **Risks:** Managers might smooth bad news or prioritize short-term market reactions over long-run enterprise value.
+
+---
+
+## Corporate Solution: Board Oversight
+- The board is the central **internal monitor**.
+- Roles include:
+  - Strategic guidance.
+  - Monitoring managerial performance.
+  - Overseeing internal control systems.
+- **Requirement:** Boards must be independent and capable of challenging management.
+
+---
+
+## Corporate Solution: Disclosure
+- Public reporting reduces the manager's **information advantage**.
+- OECD Principles emphasize transparency in:
+  - Financial results.
+  - Governance structures.
+  - Remuneration policies.
+- Disclosure makes opportunism more visible and costly.
+
+---
+
+## Corporate Solution: Internal Controls
+- Structural prevention of agency risk:
+  - **Separation of functions:** Proposal vs. Approval vs. Execution.
+  - **Independent review:** For material related-party transactions.
+  - **Internal Audit:** Set apart from regular profit centers.
+
+---
+
+## Corporate Solution: Compensation Design
+- Moves beyond simple salary to **mixed pay packages**:
+  - Fixed salary + Annual bonuses.
+  - Long-term incentives (Equity exposure).
+  - Non-financial metrics (Safety, Compliance, Quality).
+- Ties rewards to signals of actual managerial contribution.
+
+---
+
+## Corporate Limitations: "Bundled Governance"
+- Governance fails if incentives and monitoring are misaligned simultaneously.
+- **The Risk:** An independent board that is "informationally dependent" on management.
+- **Solution:** Solutions must be layered; compensation alone cannot fix a weak board.
+
+---
+
+## Public Agencies: Unique Challenges
+- **Layered Chains:** Citizens → Elected Officials → Agency Leaders → Staff.
+- **Plural Goals:** Objectives are often politically contested and hard to measure.
+- **No Price Signal:** Unlike firms, there is no market-price (stock) to summarize performance.
+- **Agency Loss:** Takes the form of "mission drift" or "budget maximization."
+
+---
+
+## Public Solution: GAO Green Book
+- **Internal Control Standards:** Designed to achieve operations, reporting, and compliance objectives.
+- **Five Components:**
+  1. Control Environment
+  2. Risk Assessment
+  3. Control Activities
+  4. Information and Communication
+  5. Monitoring
+
+---
+
+## Public Solution: Management Accountability
+- **OMB Circular A-123:** Guidance for establishing internal control and managing risk.
+- **Focus:** Operational weakness and program execution risk, not just financial fraud.
+- **Emphasis:** Public agency problems are often about "unmanaged mission risk."
+
+---
+
+## Public Solution: Layered Oversight
+- Multiple "Principals":
+  - Inspectors General (IGs).
+  - Legislative Committees.
+  - Budget Officials (OMB).
+  - Courts and the Public Record.
+- Transparency and "contestability" substitute for the missing market price signal.
+
+---
+
+## Banking: Severe Agency Problems
+- **High Leverage:** Small changes in value have huge impacts on equity.
+- **Opacity:** Bank assets are often complex and hard to value.
+- **Risk Shifting:** Traders may seek short-run gains that embed long-term "tail risk," shifting losses to deposit insurers or the system.
+
+---
+
+## Banking Solution: Prudential Supervision
+- **Basel Committee Principles:** Minimum standards for sound regulation.
+- **External Monitoring:** Ordinary shareholder oversight is insufficient for banks.
+- **Supervision:** Identifies undue risks before they become catastrophic losses to the Deposit Insurance Fund.
+
+---
+
+## Banking Solution: Governance Standards
+- Distinction between **Business-line Management** and **Independent Control Functions**.
+- Profit centers must not be allowed to dominate the risk/compliance disciplines.
+- Board-level compensation governance is mandatory for large institutions.
+
+---
+
+## Executive Compensation: Specific Tools
+- **Pay Versus Performance:** SEC rules require disclosing the relationship between executive pay and financial performance.
+- **Clawbacks:** Mechanisms to retrieve pay if the basis for that pay (e.g., accounting results) later proves erroneous.
+- **Bonding:** These tools act as "bonding devices" for the principal.
+
+---
+
+## The Timing Problem in Banking
+- **Apparent Profits vs. Realized Losses:** A banker can be rewarded today for risk that takes years to surface.
+- **Governance Response:**
+  - Deferral of bonuses.
+  - Ex post adjustments.
+  - Independent risk review.
+
+---
+
+## Conclusion: Matched Institutional Bundles
+- There is no "silver bullet" for agency problems.
+- **Summary of Strategy:**
+  - Hidden effort? Use **Incentive Design**.
+  - Information asymmetry? Use **Disclosure & Audit**.
+  - Process abuse? Use **Formal Controls**.
+  - Risk shifting? Use **Supervision & Deferral**.
+- Institutions work best when they **channel self-interest** rather than assuming it away.
